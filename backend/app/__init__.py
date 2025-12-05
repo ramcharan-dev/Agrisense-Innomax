@@ -1,0 +1,3 @@
+"""
+Fertilizer Advisory System Application
+"""

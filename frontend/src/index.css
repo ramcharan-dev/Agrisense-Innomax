@@ -1,0 +1,225 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Noto+Sans+Telugu:wght@400;500;600;700&display=swap');
+
+@layer base {
+  :root {
+    /* Agricultural green palette */
+    --background: 85 25% 97%;
+    --foreground: 150 30% 12%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 150 30% 12%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 150 30% 12%;
+
+    /* Fresh green primary */
+    --primary: 142 55% 35%;
+    --primary-foreground: 0 0% 100%;
+
+    /* Warm terracotta secondary */
+    --secondary: 30 45% 92%;
+    --secondary-foreground: 30 50% 25%;
+
+    --muted: 85 15% 92%;
+    --muted-foreground: 150 10% 45%;
+
+    /* Golden amber accent */
+    --accent: 38 85% 55%;
+    --accent-foreground: 38 90% 15%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 142 20% 85%;
+    --input: 142 20% 85%;
+    --ring: 142 55% 35%;
+
+    --radius: 0.75rem;
+
+    /* Custom tokens */
+    --success: 142 70% 40%;
+    --success-foreground: 0 0% 100%;
+    
+    --warning: 38 92% 50%;
+    --warning-foreground: 38 90% 15%;
+
+    --earth: 30 35% 30%;
+    --earth-foreground: 30 20% 95%;
+
+    /* Gradients */
+    --gradient-hero: linear-gradient(135deg, hsl(142 55% 35%) 0%, hsl(158 50% 30%) 100%);
+    --gradient-card: linear-gradient(180deg, hsl(0 0% 100%) 0%, hsl(85 25% 97%) 100%);
+    --gradient-warm: linear-gradient(135deg, hsl(38 85% 55%) 0%, hsl(30 70% 50%) 100%);
+    --gradient-earth: linear-gradient(135deg, hsl(30 35% 30%) 0%, hsl(25 40% 25%) 100%);
+
+    /* Shadows */
+    --shadow-sm: 0 1px 2px 0 hsl(142 20% 20% / 0.05);
+    --shadow-md: 0 4px 6px -1px hsl(142 20% 20% / 0.1), 0 2px 4px -2px hsl(142 20% 20% / 0.1);
+    --shadow-lg: 0 10px 15px -3px hsl(142 20% 20% / 0.1), 0 4px 6px -4px hsl(142 20% 20% / 0.1);
+    --shadow-glow: 0 0 40px hsl(142 55% 35% / 0.15);
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 150 20% 8%;
+    --foreground: 85 25% 95%;
+
+    --card: 150 20% 12%;
+    --card-foreground: 85 25% 95%;
+
+    --popover: 150 20% 12%;
+    --popover-foreground: 85 25% 95%;
+
+    --primary: 142 60% 45%;
+    --primary-foreground: 150 30% 8%;
+
+    --secondary: 30 30% 18%;
+    --secondary-foreground: 30 40% 85%;
+
+    --muted: 150 15% 18%;
+    --muted-foreground: 85 10% 60%;
+
+    --accent: 38 75% 50%;
+    --accent-foreground: 38 90% 10%;
+
+    --destructive: 0 62% 50%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 150 15% 20%;
+    --input: 150 15% 20%;
+    --ring: 142 60% 45%;
+
+    --success: 142 60% 45%;
+    --success-foreground: 150 30% 8%;
+    
+    --warning: 38 80% 50%;
+    --warning-foreground: 38 90% 10%;
+
+    --earth: 30 25% 45%;
+    --earth-foreground: 30 20% 10%;
+
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    font-family: 'Plus Jakarta Sans', 'Noto Sans Telugu', system-ui, sans-serif;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-bold tracking-tight;
+  }
+}
+
+@layer utilities {
+  .text-gradient-hero {
+    background: var(--gradient-hero);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .text-gradient-warm {
+    background: var(--gradient-warm);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .bg-gradient-hero {
+    background: var(--gradient-hero);
+  }
+
+  .bg-gradient-warm {
+    background: var(--gradient-warm);
+  }
+
+  .bg-gradient-earth {
+    background: var(--gradient-earth);
+  }
+
+  .shadow-glow {
+    box-shadow: var(--shadow-glow);
+  }
+
+  .animate-float {
+    animation: float 6s ease-in-out infinite;
+  }
+
+  .animate-pulse-slow {
+    animation: pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  }
+
+  .animate-grow {
+    animation: grow 2s ease-out forwards;
+  }
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-20px);
+  }
+}
+
+@keyframes grow {
+  0% {
+    transform: scale(0.95);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: hsl(var(--muted));
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: hsl(var(--primary) / 0.3);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: hsl(var(--primary) / 0.5);
+}

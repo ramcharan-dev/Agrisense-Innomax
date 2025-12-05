@@ -1,0 +1,3 @@
+# Mock crop stage model file
+# This is a placeholder file to fix the crop stage detection error
+# In production, this would be a trained TensorFlow model file

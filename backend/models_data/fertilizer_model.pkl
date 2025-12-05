@@ -1,0 +1,3 @@
+# Mock fertilizer model file - fixed version
+# This is a placeholder file to fix the fertilizer recommendation error
+# In production, this would be a trained scikit-learn model file

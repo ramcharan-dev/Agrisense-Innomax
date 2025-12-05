@@ -1,0 +1,23 @@
+# BACKEND
+backend/venv/
+backend/.env
+
+# FRONTEND
+frontend/node_modules/
+
+# Logs
+*.log
+
+# Build
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+
+# Python stuff
+__pycache__/
+
+# Others
+.DS_Store
